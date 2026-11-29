@@ -5,14 +5,15 @@ body {
     position: relative; 
     top: 3.1vw;
     left: 15.652vw;
-    max-width: 100%;
+    width: 14.3229166667vw;
+    height: auto;
     }
 h1 {
     position: relative; 
     top: -16.40625vw;
     margin-left: 36.458vw;
     font-family: "Boston Angel", cursive;
-    font-size: 150px;
+    font-size: 7.8125vw;
     }
 h2 {
     position: relative; 
@@ -49,18 +50,20 @@ p {
     position: relative; 
     bottom: 13.020vw;
     right: -78.125vw;
-    max-width: 100%;
+    width: 16.51vw;
+    height: auto;
     }
 .goat {
     position: relative;
-    max-width: 25%;
+    width: 25vw;
     bottom: 13.020vw;
     left: -10.41666vw;
+    height: auto;
     }
 .lien {
     color: white;
     background-color: black; 
-    padding: 0.520833vw 0.520833vw;
+    padding: 0.520833vw 1.04166vw;
     border-radius:52.08vw;
     text-decoration: none; /* Vert */
     position: relative; 
@@ -74,7 +77,8 @@ p {
     position: relative; 
     margin-bottom: 3.90625vw;
     left: 15.625vw;
-    max-width: 25%;
+    width: 22vw;
+    height: auto;
     }
 h4 {
     position: relative; 
@@ -101,7 +105,8 @@ h4 {
     position: relative; 
     top: -7.8125vw;
     margin-left:52.083vw;
-    max-width:35%; 
+    width:35vw;
+    height: auto;
 }
 .texte2 {
     position: relative; 
@@ -124,5 +129,6 @@ h4 {
     position: relative; 
     margin-top: -15.625vw;
     margin-left: 10.41666vw;
-    max-width: 35%;
+    width: 35vw;
+    height: auto;
 }
