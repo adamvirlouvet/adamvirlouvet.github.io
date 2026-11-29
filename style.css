@@ -3,124 +3,126 @@ body {
 }
 .logo { 
     position: relative; 
-    top: 60px;
-    left: 300px;
+    top: 3.1vw;
+    left: 15.652vw;
+    max-width: 100%;
     }
 h1 {
     position: relative; 
-    top: -315px;
-    margin-left: 700px;
+    top: -16.40625vw;
+    margin-left: 36.458vw;
     font-family: "Boston Angel", cursive;
     font-size: 150px;
     }
 h2 {
     position: relative; 
-    top: -20px;
+    top: -1.04166vw;
     text-align: center;
-    font-size: 80px;
+    font-size: 4.16666vw;
     font-family: "PT Serif Caption", serif;
     }
 h3 {
     position: relative; 
-    top: -400px;
-    margin-left: 650px;
-    font-size: 40px;
+    top: -20.83333vw;
+    margin-left: 33.854vw;
+    font-size: 2.08333vw;
     font-family: "Boston Angel", cursive;
     }
 p {
-    font-size: 30px;
+    font-size: 1.5625vw;
     font-family: "Lilita One", sans-serif;
     
     }
 .description {
     position: relative; 
-    margin-top:-300px;
-    margin-left:100px;
+    margin-top:-15.625vw;
+    margin-left:5.0283vw;
     text-align: center;
     }
 .acheter {
     position: relative; 
-    margin-top:-300px;
-    margin-left:100px;
+    margin-top:-15.625vw;
+    margin-left:5.0283vw;
     text-align: center;
     }
 .magnésia {
     position: relative; 
-    bottom: 250px;
-    right: -1500px;
+    bottom: 13.020vw;
+    right: -78.125vw;
+    max-width: 100%;
     }
 .goat {
     position: relative;
     max-width: 25%;
-    bottom: 250px;
-    left: -200px;
+    bottom: 13.020vw;
+    left: -10.41666vw;
     }
 .lien {
     color: white;
     background-color: black; 
-    padding: 10px 20px;
-    border-radius:1000px;
+    padding: 0.520833vw 0.520833vw;
+    border-radius:52.08vw;
     text-decoration: none; /* Vert */
     position: relative; 
-    bottom: 100px;
-    left: 0px;
-    font-size: 30px;
+    bottom: 5.20833vw;
+    left: 0vw;
+    font-size: 1.5625vw;
     font-family: "Faculty Glyphic", sans-serif;
     text-align: center;
     }
 .magnésia2 {
     position: relative; 
-    margin-bottom: 75px;
-    left: 300px;
+    margin-bottom: 3.90625vw;
+    left: 15.625vw;
     max-width: 25%;
     }
 h4 {
     position: relative; 
-    font-size: 50px;
+    font-size: 2.60416vw;
     font-family: "PT Serif Caption", serif;
     }
 .titre1 {
     position: relative; 
-    top: -450px;
-    margin-left: 1150px;
+    top: -23.4375vw;
+    margin-left: 59.375vw;
     }
 .texte1 {
     position: relative;
-    top:-475px;
-    margin-left:750px;
+    top:-24.765625vw;
+    margin-left:39.0625vw;
     text-align: center;    
 }
 .titre2 {
     position: relative; 
-    margin-top: -380px;
-    margin-left:450px;
+    margin-top: -19.79166vw;
+    margin-left:23.4375vw;
     }
 .main {
     position: relative; 
-    margin-top: -150px;
-    margin-left:1000px;
+    top: -7.8125vw;
+    margin-left:52.083vw;
     max-width:35%; 
 }
 .texte2 {
     position: relative; 
-    margin-top: -200px;
-    margin-left:-775px;
+    margin-top: -17vw;
+    margin-left: -40.36vw;
     text-align: center;
 }
 .titre3 {
     position: relative; 
-    margin-top: 130px;
-    margin-left: 1175px;
+    margin-top: 6.77083vw;
+    margin-left: 61.25vw;
     }
 .texte3 {
     position: relative;
-    margin-top:-25px;
-    margin-left:750px;
+    margin-top:-1.30208vw;
+    margin-left:39.0625vw;
     text-align: center;
 }
 .grimpeur {
     position: relative; 
-    margin-top: -300px;
-    margin-left: 200px;
+    margin-top: -15.625vw;
+    margin-left: 10.41666vw;
     max-width: 35%;
 }
