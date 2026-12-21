@@ -127,8 +127,15 @@ h4 {
 }
 .grimpeur {
     position: relative; 
-    margin-top: -15.625vw;
+    top: -39vw;
     margin-left: 10.41666vw;
     width: 35vw;
+    height: auto;
+}
+.video {
+    position: relative; 
+    margin-top: 5vw;
+    margin-left: 13vw;
+    width: 20vw;
     height: auto;
 }
