@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f1ffe8;
+}
+h1{
+    font-size: 5vw;
+    font-family: "Boston Angel", cursive;
+    text-align: center;
+}
+h2{
+    font-size: 3.5vw;
+    font-family: "PT Serif Caption", serif;
+    text-align: center;
+}
+p{
+    font-size: 1.5vw;
+    font-family: "Lilita One", sans-serif;
+    line-height: 1.5;
+}
+.titre1{
+    position: relative;
+    margin-top: 3vw;
+}
+.texte1 {
+    position: relative;
+    margin-top: 7vw;
+    width: 80vw;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.logo {
+    position: relative;
+    margin-top: 5vw;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20vw;
+    height: auto;
+}
+.explicationlogo {
+    position: relative;
+    margin-top: 5vw;
+    text-align: center;
+}
+.titre2 {
+    position: relative;
+    margin-top: 7vw;
+}
+.texte2 {
+    position: relative;
+    margin-top: 7vw;
+    width: 80vw;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+}
+.titre3 {
+    position: relative;
+    margin-top: 7vw;
+}
+.texte3 {
+    position: relative;
+    margin-top: 7vw;
+    width: 60vw;
+    text-align: justify;
+    font-size: 1.5vw;
+    font-family: "Lilita One", sans-serif;
+    line-height: 1.5;
+    margin-left: 5vw;
+}
+.liste {
+    position: relative;
+    margin-top: -1vw;
+    width: 60vw;
+    text-align: justify;
+    font-size: 1.5vw;
+    font-family: "Lilita One", sans-serif;
+    line-height: 1.5;
+    margin-left: 5vw;
+}
+.eb{
+    position: relative;
+    top: -32.5vw;
+    margin-left: 75vw;
+    width: 20vw;
+    height: auto;
+}
+.titre4 {
+    position: relative;
+    margin-top: -27.5vw;
+}
+.texte4 {
+    position: relative;
+    margin-top: 7vw;
+    width: 60vw;
+    text-align: justify;
+    margin-left: 5vw;
+}
+.logo2 {
+    position: relative;
+    margin-left: 76vw;
+    margin-top: -36vw;
+    display: block;
+    width: 13vw;
+    height: auto;
+}
+.étiquette {
+    position: relative;
+    margin-top: 2vw;
+    margin-left: 68vw;
+    width: 28vw;
+    height: auto;
+}
+.titre5 {
+    position: relative; 
+    margin-top: 8vw;
+}
+.texte5 {
+    position: relative; 
+    margin-top: 10vw;
+    width: 40vw;
+    text-align: justify;
+    margin-left: 5vw;
+}
+.maquette {
+    position: relative; 
+    margin-top: -33vw;
+    margin-left: 50vw;
+    width: 40vw;
+    height: auto;
+}
+.titre6 {
+    position: relative; 
+    margin-top: 7vw;
+}
+.texte6 {
+    position: relative; 
+    margin-top: 7vw;
+    width: 85vw;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+}
+h3{
+    font-size: 2.5vw;
+    font-family: "Boston Angel", cursive;
+}
+.avant {
+    position: relative; 
+    margin-top: 7vw;
+    margin-left: 27.5vw;
+}
+.après {
+    position: relative; 
+    margin-top: -6vw;
+    margin-left: 67.5vw;
+}
+.avantphoto {
+    position: relative; 
+    margin-top: 3vw;
+    margin-left: 20vw;
+    width: 20vw;
+    height: auto;
+}
+.aprèsphoto {
+    position: relative; 
+    top: -35.75vw;
+    margin-left: 60vw;
+    width: 20vw;
+    height: auto;
+}
